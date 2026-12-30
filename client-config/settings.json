@@ -1,5 +1,11 @@
 {
   "clientName": "SiteWebPerso-Client",
   "version": "1.0.0",
-  "linkedProject": "SiteWebPerso"
+  "linkedProject": "SiteWebPerso",
+  "ecosystem": {
+    "site": "https://github.com/teremuhamblin/SiteWebPerso",
+    "client": "https://github.com/teremuhamblin/SiteWebPerso-Client",
+    "server": "https://github.com/teremuhamblin/SiteWebPerso-Server",
+    "apiBaseUrl": "http://localhost:3000/api"
+  }
 }
