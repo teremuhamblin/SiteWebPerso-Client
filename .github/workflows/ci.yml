@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Vérification des fichiers
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Vérifier les fichiers requis
+        run: |
+          for fichier in README.md CHANGELOG.md public/index.html assets/banner.svg; do
+            if [ -f "$fichier" ]; then
+              echo "✅ $fichier présent"
+            else
+              echo "❌ $fichier manquant"
+              exit 1
+            fi
+          done
+          echo "🎉 Tous les fichiers requis sont présents."
