@@ -6,9 +6,10 @@
 
 ### Client officiel utilisant SiteWebPerso comme dépendance
 
-[![Version](https://img.shields.io/badge/version-1.0.0-7c3aed?style=for-the-badge)](https://github.com/teremuhamblin/SiteWebPerso-Client/releases)
+[![Version](https://img.shields.io/badge/version-1.0.0-1572B6?style=for-the-badge)](https://github.com/teremuhamblin/SiteWebPerso-Client/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/SiteWebPerso-Client/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/SiteWebPerso-Client/actions/workflows/ci.yml)
-[![Licence](https://img.shields.io/badge/licence-MIT-green?style=for-the-badge)](LICENSE)
+
+[![Licence](https://img.shields.io/badge/licence-MIT-1572B6?style=for-the-badge)](LICENSE)
 
 </div>
 
